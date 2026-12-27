@@ -1,0 +1,7 @@
+timestamp,user,src_ip,result,failed_count
+2026-03-10T08:01:12Z,sara@contoso.example,203.0.113.45,Failure,7
+2026-03-10T08:03:40Z,omar@contoso.example,203.0.113.45,Failure,6
+2026-03-10T08:10:05Z,hana@contoso.example,198.51.100.7,Failure,2
+2026-03-10T08:15:22Z,khaled@contoso.example,192.0.2.10,Success,0
+2026-03-10T08:21:09Z,mona@contoso.example,198.51.100.20,Failure,3
+2026-03-10T08:30:00Z,youssef@contoso.example,192.0.2.44,Success,0

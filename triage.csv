@@ -1,0 +1,9 @@
+source,ip,failed,distinct_users,pattern,success_after,lead
+ssh,203.0.113.45,6,4,possible password spraying,no,yes
+ssh,192.0.2.10,2,1,no pattern,no,no
+ssh,198.51.100.7,1,1,no pattern,yes,no
+signin,203.0.113.45,2,2,no pattern,no,no
+signin,198.51.100.7,1,1,no pattern,no,no
+signin,192.0.2.10,0,0,no pattern,no,no
+signin,198.51.100.20,1,1,no pattern,no,no
+signin,192.0.2.44,0,0,no pattern,no,no

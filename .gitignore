@@ -1,0 +1,26 @@
+# --- secrets: never commit a key -------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+api_key.txt
+
+# --- local cache and throw-away output ------------------------------------
+enrichment_cache.json
+report_from_results.csv
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# --- editors and operating systems ----------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

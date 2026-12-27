@@ -1,0 +1,11 @@
+{
+  "_note": "Synthetic offline threat-intel answers for the lab. Every value here is made up for testing. Documentation IP ranges only.",
+  "lookups": {
+    "203.0.113.45": {"abuseConfidenceScore": 85, "totalReports": 42, "countryCode": "ZZ", "usageType": "Data Center/Web Hosting/Transit", "lastReportedAt": "2026-03-09T21:14:00Z"},
+    "203.0.113.99": {"abuseConfidenceScore": 60, "totalReports": 8, "countryCode": "ZZ", "usageType": "Data Center/Web Hosting/Transit", "lastReportedAt": "2026-03-11T18:02:00Z"},
+    "198.51.100.7": {"abuseConfidenceScore": 12, "totalReports": 3, "countryCode": "ZZ", "usageType": "Commercial", "lastReportedAt": "2026-02-20T10:00:00Z"},
+    "198.51.100.20": {"abuseConfidenceScore": 25, "totalReports": 5, "countryCode": "ZZ", "usageType": "Fixed Line ISP", "lastReportedAt": "2026-03-01T07:30:00Z"},
+    "192.0.2.10": {"abuseConfidenceScore": 0, "totalReports": 0, "countryCode": "ZZ", "usageType": "Unknown", "lastReportedAt": null},
+    "192.0.2.80": {"abuseConfidenceScore": 0, "totalReports": 0, "countryCode": "ZZ", "usageType": "Unknown", "lastReportedAt": null}
+  }
+}

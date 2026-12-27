@@ -1,0 +1,19 @@
+IPs (first appearance):
+203.0.113.45
+198.51.100.7
+10.0.0.15
+192.0.2.80
+203.0.113.99
+Domains (sorted):
+cdn-files.example.net
+login-check.example.com
+MD5:
+d41d8cd98f00b204e9800998ecf8427e
+SHA-1:
+(none)
+SHA-256:
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Rejected candidates:
+999.10.10.10 not a valid IPv4 address
+invoice.pdf file name, not a domain
+powershell.exe file name, not a domain

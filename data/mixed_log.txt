@@ -1,0 +1,11 @@
+Mar 12 10:01:05 lab-web01 sshd[3101]: Failed password for root from 203.0.113.45 port 52001 ssh2
+Mar 12 10:01:09 lab-web01 sshd[3103]: Failed password for invalid user admin from 203.0.113.45 port 52010 ssh2
+Mar 12 10:01:14 lab-web01 sshd[3105]: Failed password for invalid user test from 203.0.113.45 port 52022 ssh2
+Mar 12 10:02:40 lab-web01 sshd[3110]: Failed password for deploy from 198.51.100.7 port 40100 ssh2
+Mar 12 10:03:15 lab-web01 sshd[3114]: Accepted password for deploy from 198.51.100.7 port 40111 ssh2
+Mar 12 10:04:02 lab-web01 sshd[3120]: Server build 999.10.10.10 started
+2026-03-12 10:05:10 proxy BLOCK src=10.0.0.15 dst=192.0.2.80 host=cdn-files.example.net
+2026-03-12 10:05:44 edr ALERT host=WS-LAB-02 file=invoice.pdf md5=d41d8cd98f00b204e9800998ecf8427e
+2026-03-12 10:05:50 edr ALERT host=WS-LAB-02 process=powershell.exe sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-03-12 10:06:20 email REPORT url=hxxp://login-check[.]example[.]com/verify
+2026-03-12 10:07:01 analyst NOTE ticket mentions 203[.]0[.]113[.]99

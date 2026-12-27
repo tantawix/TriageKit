@@ -1,0 +1,6 @@
+[
+  {"ioc": "203.0.113.45", "type": "ip", "score": "85", "source": "AbuseIPDB", "verdict": "malicious"},
+  {"ioc": "198.51.100.7", "type": "ip", "score": "0", "source": "AbuseIPDB", "verdict": "clean"},
+  {"ioc": "login-check.example.net", "type": "domain", "score": "unknown", "source": "VirusTotal", "verdict": "unrated", "raw": {"note": "rate limited"}},
+  {"ioc": "=SUM(1+2)", "type": "subject", "source": "manual", "verdict": "needs review"}
+]

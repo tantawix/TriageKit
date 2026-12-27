@@ -1,0 +1,8 @@
+# TriageKit recommendations
+# Every line below is a RECOMMENDATION. No action has been taken.
+# TriageKit has no function that blocks, disables, isolates or deletes anything.
+# An analyst decides, and the change is made in the tool that owns the control.
+# allowlist in force (never recommended for blocking): 10.0.0.15, 127.0.0.1, 192.0.2.10
+
+RECOMMEND block 203[.]0[.]113[.]45: needs analyst approval - 6 failed SSH logins and 2 failed sign-ins, at or above the threshold of 3
+RECOMMEND review 203[.]0[.]113[.]99: needs analyst approval - reputation score 60 from lab_intel_file at 2026-03-12T12:00:00Z; a score is one source's opinion, not proof

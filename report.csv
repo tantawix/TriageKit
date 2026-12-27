@@ -1,0 +1,13 @@
+ioc,ioc_type,status,source,score,report_count,country,usage_type,checked_at_utc,ssh_failed_logins,signin_failed_logins,distinct_users,pattern,success_after,allowlisted,first_seen,note
+203[.]0[.]113[.]45,ip,ok,lab_intel_file,85,42,ZZ,Data Center/Web Hosting/Transit,2026-03-12T12:00:00Z,6,2,4,"few attempts per user, many users",no,no,auth.log,synthetic offline lab value
+192[.]0[.]2[.]10,ip,ok,lab_intel_file,0,0,ZZ,Unknown,2026-03-12T12:00:00Z,2,0,1,no pattern,no,yes,auth.log,synthetic offline lab value
+198[.]51[.]100[.]7,ip,ok,lab_intel_file,12,3,ZZ,Commercial,2026-03-12T12:00:00Z,1,1,1,no pattern,yes,no,auth.log,synthetic offline lab value
+10[.]0[.]0[.]15,ip,skipped_internal,N/A,N/A,N/A,N/A,N/A,N/A,0,0,0,no pattern,no,yes,mixed_log.txt,internal or reserved address: never sent to a provider
+192[.]0[.]2[.]80,ip,ok,lab_intel_file,0,0,ZZ,Unknown,2026-03-12T12:00:00Z,0,0,0,no pattern,no,no,mixed_log.txt,synthetic offline lab value
+203[.]0[.]113[.]99,ip,ok,lab_intel_file,60,8,ZZ,Data Center/Web Hosting/Transit,2026-03-12T12:00:00Z,0,0,0,no pattern,no,no,mixed_log.txt,synthetic offline lab value
+192[.]0[.]2[.]44,ip,no_data,lab_intel_file,N/A,N/A,N/A,N/A,2026-03-12T12:00:00Z,0,0,0,no pattern,no,no,alerts.json,no record in the offline lab intel file (use --live for a real lookup)
+198[.]51[.]100[.]20,ip,ok,lab_intel_file,25,5,ZZ,Fixed Line ISP,2026-03-12T12:00:00Z,0,1,0,no pattern,no,no,sign_ins.csv,synthetic offline lab value
+cdn-files[.]example[.]net,domain,not_enriched,N/A,N/A,N/A,N/A,N/A,N/A,0,0,0,no pattern,no,no,mixed_log.txt,enrichment covers public IPv4 addresses only
+login-check[.]example[.]com,domain,not_enriched,N/A,N/A,N/A,N/A,N/A,N/A,0,0,0,no pattern,no,no,mixed_log.txt,enrichment covers public IPv4 addresses only
+d41d8cd98f00b204e9800998ecf8427e,md5,not_enriched,N/A,N/A,N/A,N/A,N/A,N/A,0,0,0,no pattern,no,no,mixed_log.txt,enrichment covers public IPv4 addresses only
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,sha256,not_enriched,N/A,N/A,N/A,N/A,N/A,N/A,0,0,0,no pattern,no,no,mixed_log.txt,enrichment covers public IPv4 addresses only

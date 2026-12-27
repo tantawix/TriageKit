@@ -1,0 +1,27 @@
+2026-12-26T20:01:06Z run_start input=data mode=offline outdir=. tool=TriageKit version=1.0.0
+2026-12-26T20:01:06Z input_skipped file=lab_intel.json reason="name does not match a supported pattern (see README)"
+2026-12-26T20:01:06Z input_skipped file=results.json reason="name does not match a supported pattern (see README)"
+2026-12-26T20:01:06Z read_ssh_log events=10 failed=9 file=auth.log
+2026-12-26T20:01:06Z read_signins_csv bad_records=0 file=sign_ins.csv records=6
+2026-12-26T20:01:06Z read_alerts_json alerts=4 bad_records=0 file=alerts.json
+2026-12-26T20:01:06Z read_alerts_jsonl alerts=3 bad_records=0 file=alerts.jsonl
+2026-12-26T20:01:06Z alerts_without_ip count=2 shown_as=N/A
+2026-12-26T20:01:06Z extract_iocs domain=0 file=auth.log ip=3 md5=0 rejected=0 sha1=0 sha256=0
+2026-12-26T20:01:06Z extract_iocs domain=0 file=iocs.txt ip=3 md5=0 rejected=0 sha1=0 sha256=0
+2026-12-26T20:01:06Z ioc_rejected candidate=999[.]10[.]10[.]10 file=mixed_log.txt reason="not a valid IPv4 address"
+2026-12-26T20:01:06Z ioc_rejected candidate=invoice[.]pdf file=mixed_log.txt reason="file name, not a domain"
+2026-12-26T20:01:06Z ioc_rejected candidate=powershell[.]exe file=mixed_log.txt reason="file name, not a domain"
+2026-12-26T20:01:06Z extract_iocs domain=2 file=mixed_log.txt ip=5 md5=1 rejected=3 sha1=0 sha256=1
+2026-12-26T20:01:06Z enrichment_start cache_file=enrichment_cache.json mode=offline source=lab_intel_file
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=203[.]0[.]113[.]45 score=85 source=lab_intel_file status=ok
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=192[.]0[.]2[.]10 score=0 source=lab_intel_file status=ok
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=198[.]51[.]100[.]7 score=12 source=lab_intel_file status=ok
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=10[.]0[.]0[.]15 score=N/A source=N/A status=skipped_internal
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=192[.]0[.]2[.]80 score=0 source=lab_intel_file status=ok
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=203[.]0[.]113[.]99 score=60 source=lab_intel_file status=ok
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=192[.]0[.]2[.]44 score=N/A source=lab_intel_file status=no_data
+2026-12-26T20:01:06Z enrichment_lookup cached=no ioc=198[.]51[.]100[.]20 score=25 source=lab_intel_file status=ok
+2026-12-26T20:01:06Z report_written file=report.csv rows=12 unique_iocs=12
+2026-12-26T20:01:06Z triage_written file=triage.csv rows=8
+2026-12-26T20:01:06Z recommendations_written file=recommendations.txt lines=2
+2026-12-26T20:01:06Z run_end recommendations=2 rows=12 status=ok
