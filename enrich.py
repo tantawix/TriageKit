@@ -40,6 +40,11 @@ STATUS_ERROR_TIMEOUT = "error_timeout"
 STATUS_ERROR_HTTP = "error_http"
 STATUS_NOT_ENRICHED = "not_enriched"
 
+# Only a successful answer is worth keeping. An error, a rate limit, a timeout
+# or an empty answer is retried on the next run instead of being remembered:
+# a stale failure must never hide a later success.
+CACHEABLE_STATUSES = (STATUS_OK,)
+
 
 def mask_key(key):
     """Show only the last four characters of a key, never the whole key."""
@@ -94,6 +99,15 @@ class Enricher:
             self._load_cache()
 
     # -- cache ------------------------------------------------------------
+    def _cache_key(self, ip):
+        """Cache entries are separated by mode and by address.
+
+        A lab value from the offline file must never be served to a live run,
+        and a live value must never be served to an offline run, so the mode is
+        part of the key and is stored inside the entry as a second check.
+        """
+        return f"{self.mode}:{ip}"
+
     def _load_cache(self):
         try:
             data = json.loads(self.cache_path.read_text(encoding="utf-8"))
@@ -112,6 +126,8 @@ class Enricher:
             pass  # a cache that cannot be written must not stop a run
 
     def _cache_is_fresh(self, entry):
+        if entry.get("_mode") != self.mode:
+            return False
         stamp = entry.get("_cached_at")
         if not stamp:
             return False
@@ -244,7 +260,8 @@ class Enricher:
             return _result(STATUS_SKIPPED_INTERNAL, checked_at=NA,
                            note="internal or reserved address: never sent to a provider")
 
-        cached = self._cache.get(ip)
+        key = self._cache_key(ip)
+        cached = self._cache.get(key)
         if cached and self._cache_is_fresh(cached):
             self.stats["cache_hits"] += 1
             result = {k: v for k, v in cached.items() if not k.startswith("_")}
@@ -255,10 +272,16 @@ class Enricher:
             return result
 
         result = self._lookup_offline(ip) if self.mode == "offline" else self._lookup_live(ip)
-        entry = dict(result)
-        entry["_cached_at"] = self._stamp()
-        self._cache[ip] = entry
-        self._save_cache()
+        if result.get("status") in CACHEABLE_STATUSES:
+            entry = dict(result)
+            entry["_cached_at"] = self._stamp()
+            entry["_mode"] = self.mode
+            self._cache[key] = entry
+            self._save_cache()
+        else:
+            # An error, a rate limit, a timeout or an empty answer is not kept:
+            # the next run asks again instead of replaying a failure.
+            self.stats["not_cached"] = self.stats.get("not_cached", 0) + 1
         return result
 
 
